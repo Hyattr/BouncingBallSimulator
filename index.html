@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bouncing Ball Simulator</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>Bouncing Ball Simulation</h1>
+            <p>高いところからボールを落として、跳ねる様子を観察しましょう。</p>
+        </header>
+
+        <main>
+            <div class="canvas-container">
+                <canvas id="gameCanvas"></canvas>
+                <div class="overlay" id="overlay">
+                    <button id="dropBtn" class="primary-btn">ボールを落とす</button>
+                    <button id="resetBtn" class="secondary-btn">リセット</button>
+                </div>
+            </div>
+
+            <div class="stats">
+                <div class="stat-item">
+                    <span class="label">高度</span>
+                    <span id="heightValue" class="value">0</span>
+                    <span class="unit">px</span>
+                </div>
+                <div class="stat-item">
+                    <span class="label">速度</span>
+                    <span id="velocityValue" class="value">0.0</span>
+                    <span class="unit">px/s</span>
+                </div>
+                <div class="stat-item">
+                    <span class="label">バウンド数</span>
+                    <span id="bounceCount" class="value">0</span>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 Bouncing Ball Sim</p>
+        </footer>
+    </div>
+    <script src="main.js"></script>
+</body>
+
+</html>
